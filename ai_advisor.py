@@ -1,4 +1,4 @@
-from config import client, MODEL_NAME
+from configuration import client, MODEL_NAME
 
 
 def chatbot_response(question):
